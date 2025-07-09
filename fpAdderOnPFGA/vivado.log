@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Sat Apr 26 15:16:02 2025
+# Process ID: 3028
+# Current directory: C:/fpAdderOnPFGA
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent1488 C:\fpAdderOnPFGA\project_1.xpr
+# Log file: C:/fpAdderOnPFGA/vivado.log
+# Journal file: C:/fpAdderOnPFGA\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/fpAdderOnPFGA/project_1.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/Sina Hashemi/fpAdderOnPFGA' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2017.4/data/ip'.
+open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 772.090 ; gain = 96.273
+update_compile_order -fileset sources_1
+launch_sdk -workspace C:/fpAdderOnPFGA/project_1.sdk -hwspec C:/fpAdderOnPFGA/project_1.sdk/my_des_wrapper.hdf
+INFO: [Vivado 12-393] Launching SDK...
+INFO: [Vivado 12-417] Running xsdk -workspace C:/fpAdderOnPFGA/project_1.sdk -hwspec C:/fpAdderOnPFGA/project_1.sdk/my_des_wrapper.hdf
+INFO: [Vivado 12-3157] SDK launch initiated. Please check console for any further messages.
+launch_sdk -workspace C:/fpAdderOnPFGA/project_1.sdk -hwspec C:/fpAdderOnPFGA/project_1.sdk/my_des_wrapper.hdf
+INFO: [Vivado 12-393] Launching SDK...
+INFO: [Vivado 12-417] Running xsdk -workspace C:/fpAdderOnPFGA/project_1.sdk -hwspec C:/fpAdderOnPFGA/project_1.sdk/my_des_wrapper.hdf
+INFO: [Vivado 12-3157] SDK launch initiated. Please check console for any further messages.
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Apr 26 15:36:39 2025...

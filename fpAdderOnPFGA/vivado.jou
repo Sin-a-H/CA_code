@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Sat Apr 26 15:16:02 2025
+# Process ID: 3028
+# Current directory: C:/fpAdderOnPFGA
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent1488 C:\fpAdderOnPFGA\project_1.xpr
+# Log file: C:/fpAdderOnPFGA/vivado.log
+# Journal file: C:/fpAdderOnPFGA\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/fpAdderOnPFGA/project_1.xpr
+update_compile_order -fileset sources_1
+launch_sdk -workspace C:/fpAdderOnPFGA/project_1.sdk -hwspec C:/fpAdderOnPFGA/project_1.sdk/my_des_wrapper.hdf
+launch_sdk -workspace C:/fpAdderOnPFGA/project_1.sdk -hwspec C:/fpAdderOnPFGA/project_1.sdk/my_des_wrapper.hdf
